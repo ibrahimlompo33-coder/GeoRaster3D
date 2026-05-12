@@ -1,0 +1,21 @@
+[general]
+name=GeoRaster3D
+display_name=GeoRaster3D
+version=1.0.0
+qgisMinimumVersion=3.16
+author=LOMPO Ibrahim
+email=ibrahimlompo33@gmail.com
+description=3D tools for QGIS: DEM to OBJ/STL mesh, vector extrusion, elevation profile, LAS/LAZ point cloud filtering, and 3D scene viewer.
+about=GeoRaster3D provides five 3D analysis tools: (1) Export DEM raster to OBJ and STL 3D mesh with Z-exaggeration and decimation. (2) Extrude 2D polygons (buildings) to 3D OBJ and PolygonZ Shapefile using a height attribute. (3) Extract elevation profiles along a line layer using a DEM, with CSV and PointZ Shapefile output plus matplotlib chart. (4) Load, inspect and filter LAS/LAZ point clouds by Z range, intensity and classification, with LAS and CSV output (requires laspy). (5) Configure and open a native QGIS 3D scene with DEM terrain, camera controls and solar lighting.
+icon=icon.png
+category=Raster
+tags=3D, mesh, OBJ, STL, extrusion, elevation profile, point cloud, LAS, LAZ, DEM, terrain, visualization
+plugin_license=GNU GPL v2
+experimental=False
+deprecated=False
+homepage=https://github.com/ibrahimlompo33-coder/GeoRaster3D
+repository=https://github.com/ibrahimlompo33-coder/GeoRaster3D
+tracker=https://github.com/ibrahimlompo33-coder/GeoRaster3D/issues
+hasProcessingProvider=False
+server=False
+changelog=1.0.0: Initial release. DEM mesh export (OBJ/STL), vector extrusion, elevation profile, LAS/LAZ filtering, native QGIS 3D scene.
